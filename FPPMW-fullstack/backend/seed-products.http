@@ -1,0 +1,159 @@
+# File referensi contoh request untuk seeding data awal produk tukukopi.
+# Bisa dijalankan satu per satu di Postman (Import > Raw text) atau REST Client (VS Code).
+# Pastikan server sudah berjalan di http://localhost:3000
+
+### 1. Kopi Susu Tuku
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Kopi Susu Tuku",
+  "price": 18000,
+  "description": "Espresso bold dengan susu segar",
+  "category": "Kopi Susu",
+  "stock": 20,
+  "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&h=400&fit=crop"
+}
+
+### 2. Kopi Aren
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Kopi Aren",
+  "price": 20000,
+  "description": "Gula aren asli Jawa",
+  "category": "Kopi Susu",
+  "stock": 20,
+  "image": "/image/Kopi Aren.jpg"
+}
+
+### 3. Cappuccino Cream
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Cappuccino Cream",
+  "price": 22000,
+  "description": "Foam susu micro-texture",
+  "category": "Kopi Hitam",
+  "stock": 20,
+  "image": "https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=500&h=400&fit=crop"
+}
+
+### 4. Matcha Latte
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Matcha Latte",
+  "price": 24000,
+  "description": "Matcha Uji premium",
+  "category": "Non Kopi",
+  "stock": 20,
+  "image": "/image/Matcha Latte.jpg"
+}
+
+### 5. Americano Tuku
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Americano Tuku",
+  "price": 15000,
+  "description": "Arabika Gayo single origin",
+  "category": "Kopi Hitam",
+  "stock": 20,
+  "image": "https://images.unsplash.com/photo-1551030173-122aabc4489c?w=500&h=400&fit=crop"
+}
+
+### 6. Caramel Macchiato
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Caramel Macchiato",
+  "price": 26000,
+  "description": "Homemade caramel drizzle",
+  "category": "Kopi Susu",
+  "stock": 20,
+  "image": "https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=500&h=400&fit=crop"
+}
+
+### 7. Red Velvet Latte
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Red Velvet Latte",
+  "price": 23000,
+  "description": "Cream cheese foam",
+  "category": "Non Kopi",
+  "stock": 20,
+  "image": "/image/Red velvet Latte.jpg"
+}
+
+### 8. Espresso Tonic
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Espresso Tonic",
+  "price": 21000,
+  "description": "Espresso + tonic premium",
+  "category": "Kopi Hitam",
+  "stock": 20,
+  "image": "/image/Espresso Tonic.jpg"
+}
+
+### 9. Chocolate Cream
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Chocolate Cream",
+  "price": 22000,
+  "description": "Belgian dark chocolate",
+  "category": "Non Kopi",
+  "stock": 20,
+  "image": "/image/Chocolate Cream.jpg"
+}
+
+### 10. Pandan Latte
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Pandan Latte",
+  "price": 25000,
+  "description": "Syrup pandan homemade",
+  "category": "Kopi Susu",
+  "stock": 20,
+  "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&h=400&fit=crop"
+}
+
+### 11. Hazelnut Latte
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Hazelnut Latte",
+  "price": 24000,
+  "description": "Roasted hazelnut",
+  "category": "Kopi Susu",
+  "stock": 20,
+  "image": "/image/Hazelnut Latte.jpg"
+}
+
+### 12. Cold Brew Tuku
+POST http://localhost:3000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "Cold Brew Tuku",
+  "price": 19000,
+  "description": "12-hour steeped cold brew",
+  "category": "Kopi Hitam",
+  "stock": 20,
+  "image": "/image/Cold Brew Tuku.jpg"
+}
